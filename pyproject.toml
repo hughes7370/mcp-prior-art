@@ -1,0 +1,25 @@
+[project]
+name = "mcp-prior-art"
+version = "0.1.0"
+description = "MCP server for AI-powered prior art search and patent landscape analysis"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Chase Hughes" }]
+dependencies = [
+    "fastmcp>=2.0.0",
+    "httpx>=0.28.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "tenacity>=8.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.5.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
